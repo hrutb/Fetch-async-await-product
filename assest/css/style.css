@@ -1,0 +1,45 @@
+.navbar{ 
+     height: 40;
+     background-color: rgb(76, 163, 250);   
+} 
+
+.spinner{ 
+          position: fixed;
+          top: 0;
+          left: 0;
+          height: 100%;
+          width: 100%;
+          background-color: rgba(255,255,255,0.8);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+      } 
+
+
+ 
+
+figure img{ 
+             height: 250px;
+             width: 200px;
+        }
+
+
+ .card-body figcaption h4{ 
+           font-size: 20px;
+    }
+
+footer{ 
+      height: 20px;
+      background-color: rgb(0, 170, 255);
+   } 
+
+
+
+.card-header  h4{ 
+          text-overflow: ellipsis;
+          white-space: nowrap;
+          overflow: hidden;
+}
+
+
+
